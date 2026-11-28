@@ -41,7 +41,7 @@ print(f"Balance: {accounts[0].get_balance()}") # this prints the balance. it cal
 # a space
 accounts[0].set_balance(-100) # sets balance to -100
 print(f"Account Number: {accounts[0].account_number}") # same as above that prints the account number
-print(f"Balance: {accounts[0].balance:.2f}") # same also as above that prints the balance. adds 2 decimal places.
+print("Balance: %.2f" % accounts[0].balance) # since f has been removed "%" shows the spot where value is to be put in, .2 is the one that tells the code "hey add two numbers after the decimal!". the "f" is sayig that it is a float or a decimal number, the second % is the connector from the left part of the code to the right. the last parts is just the accounts calling the method "balance".
 # a space
 # the accounts[0] if you might ask, is the first object in the list "accounts". since indexing starts at index zero, and the index zero is the bank 1. and at line 39, 40, 43, 44 it calls the methods on the first object in the list which is bank1.
 
