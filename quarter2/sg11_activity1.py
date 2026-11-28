@@ -42,23 +42,32 @@ class Philhealth_Patient(Patient):
 
 # object/patients variables
 patient1 = Patient("Juan Dela Cruz", 15000.00)
-senior_patient1 = Senior_Patient("Maria Santos", 15000.00)
-philhealth_patient1 = Philhealth_Patient("Pedro Reyes", 15000.00)
+senior1 = Senior_Patient("Maria Santos", 15000.00)
+philhealth1 = Philhealth_Patient("Pedro Reyes", 15000.00)
 
+# prints the output for the patients with and without discounts
 print("Hospital Billing System")
 print("-----------------------")
 
-# stores objects/patients in the list
-patients = [patient1, senior_patient1, philhealth_patient1]
+# for the output of normal patient
+print(f"Patient Name: {patient1.get_name()}")
+patient1.display_patient_type()
+print(f"Original Bill: ₱{patient1.get_bill_amount():.2f}")
+print(f"Final Bill: ₱{patient1.calculate_bill():.2f}")
+print()
 
-# starts a loop through each patients included in the list
-for i in patients:
-    # displays patient's name, og bill, and final bill for all objects
-    print(f"Patient Name: {i.get_name()}") 
-    i.display_patient_type() # i is for each of the list of patients
-    print(f"Original Bill: ₱{i.get_bill_amount():.2f}")
-    print(f"Final Bill: ₱{i.calculate_bill():.2f}")
-    print()
+# for the output of the senior citizen patient
+print(f"Patient Name: {senior1.get_name()}")
+senior1.display_patient_type()
+print(f"Original Bill: ₱{senior1.get_bill_amount():.2f}")
+print(f"Final Bill: ₱{senior1.calculate_bill():.2f}")
+print()
 
+# for the output of the philhealth patient
+print(f"Patient Name: {philhealth1.get_name()}")
+philhealth1.display_patient_type()
+print(f"Original Bill: ₱{philhealth1.get_bill_amount():.2f}")
+print(f"Final Bill: ₱{philhealth1.calculate_bill():.2f}")
+print()
 
 
